@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-181248-B122-Consecutive-three-site-marginals-of-open-boundary-binary-bond-t",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "For $A_0,A_1\\in\\mathbb C^{2\\times2}$, $\\alpha\\in\\mathbb C^{1\\times2}$, $\\beta\\in\\mathbb C^{2\\times1}$, the amplitude tensor is $\\psi_w=\\alpha A_{w_1}\\cdots A_{w_N}\\beta$ for $w\\in\\{0,1\\}^N$. Let $X_N\\subseteq\\mathbb C^{\\{0,1\\}^N}$ be the affine Zariski closure of the set of all such tensors. For $N\\ge4$ and $0\\le a\\le N-3$, $b=N-3-a$, the improper marginal is $(\\mu_a\\psi)_{ijk}=\\sum_{u\\in\\{0,1\\}^a}\\sum_{v\\in\\{0,1\\}^b}\\psi_{uijkv}$. Claim: $\\mu_a$ maps $X_N$ into $X_3$, and there is a polynomial $g$ in the eight three-site coordinates with $U=X_3\\cap\\{g\\ne0\\}$ nonempty, and a rational map $F_{N,a}$ (polynomial numerators over one polynomial denominator, nonvanishing on $U$) with $F_{N,a}(U)\\subseteq X_N$, $\\mu_aF_{N,a}=\\mathrm{id}$ on $U$, and $F_{N,a}\\mu_a=\\mathrm{id}$ on $X_N\\cap\\{g\\circ\\mu_a\\ne0\\}$. Moreover the vanishing ideals of $X_N$ and $X_3$ are prime.",
+          "title": "Consecutive three-site marginals of open-boundary binary bond-two MPS are birational",
+          "value": "Critch and Morton asked whether summing over all but three consecutive sites loses information generically for these matrix product states (no stochastic normalization, free boundary vectors). Birationality means generic amplitudes of any length are recoverable from the three-site marginal.\n\nThe proof shows the three-site marginal lies on the quartic $\\det K(t)=0$ and uses a $4\\times4$ linear system to reconstruct a three-site representation. Inverse powers of $A_0+A_1$ restore the omitted sites, giving the explicit inverse $F_{N,a}(t)_w=\\ell C^{-a}M_{w_1}\\cdots M_{w_N}C^{-b}r$ on a nonempty principal open chart. A gauge argument and irreducibility of closures of polynomial images of affine space give the two inverse identities and primality."
+        },
+        "zh": {
+          "statement": "设 $A_0,A_1\\in\\mathbb C^{2\\times2}$，$\\alpha\\in\\mathbb C^{1\\times2}$，$\\beta\\in\\mathbb C^{2\\times1}$，振幅张量为 $\\psi_w=\\alpha A_{w_1}\\cdots A_{w_N}\\beta$（$w\\in\\{0,1\\}^N$）。令 $X_N\\subseteq\\mathbb C^{\\{0,1\\}^N}$ 为所有此类张量构成集合的仿射 Zariski 闭包。对 $N\\ge4$、$0\\le a\\le N-3$、$b=N-3-a$，定义非正常边缘 $(\\mu_a\\psi)_{ijk}=\\sum_{u\\in\\{0,1\\}^a}\\sum_{v\\in\\{0,1\\}^b}\\psi_{uijkv}$。断言：$\\mu_a$ 把 $X_N$ 映入 $X_3$，且存在关于八个三格点坐标的多项式 $g$，使 $U=X_3\\cap\\{g\\ne0\\}$ 非空，并存在有理映射 $F_{N,a}$（分子为多项式、共用一个在 $U$ 上不为零的多项式分母），满足 $F_{N,a}(U)\\subseteq X_N$，在 $U$ 上 $\\mu_aF_{N,a}=\\mathrm{id}$，且在 $X_N\\cap\\{g\\circ\\mu_a\\ne0\\}$ 上 $F_{N,a}\\mu_a=\\mathrm{id}$。此外 $X_N$ 与 $X_3$ 的消失理想都是素理想。",
+          "title": "开放边界二元键维数二矩阵乘积态的连续三格点边缘映射是双有理的",
+          "value": "Critch 与 Morton 问：对这类矩阵乘积态（无随机归一化、边界向量自由），对除连续三个格点外的所有格点求和，是否在一般情形下丢失信息。双有理性意味着任意长度的一般振幅都可由三格点边缘恢复。\n\n证明先说明三格点边缘位于四次超曲面 $\\det K(t)=0$ 上，再用一个 $4\\times4$ 线性方程组重构三格点表示，并用 $A_0+A_1$ 的逆幂恢复被省略的格点，在非空主开图上给出显式逆 $F_{N,a}(t)_w=\\ell C^{-a}M_{w_1}\\cdots M_{w_N}C^{-b}r$。规范论证以及仿射空间多项式像之闭包的不可约性给出两个逆等式和素性。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Haobo Ma",
+          "Wenlin Zhang"
+        ],
+        "locator": "Manuscript lines 59–64, 48",
+        "path": "README.md",
+        "prior_credit": "Proved by Haobo Ma and Wenlin Zhang in this note, settling Conjecture 8 of A. Critch and J. Morton, Algebraic geometry of matrix product states, SIGMA 10 (2014), 095. It builds on the quartic relation of Critch–Morton Theorem 7 (also in Pachter–Sturmfels) and parallels Critch's birationality results for binary hidden Markov models.",
+        "revision": "8c8749507d540a355cca3b3649f09d08937c7447",
+        "sha256": "f2134860807909245ef6b4f7b00160ab592c9aa7e959e639bdfef1baec20a134"
+      },
+      "state": "preparing",
+      "target_digest": "680a384e077d654d38ffeb98b8041d730939181fbaa55eea5ffb5fc13d68ccbc"
+    }
+  }
 }
